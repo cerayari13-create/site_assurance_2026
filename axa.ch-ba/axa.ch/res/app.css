@@ -1,0 +1,369 @@
+*{
+    max-width: 100%;
+    outline: none;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    margin: 0;
+    background: #fafafa;
+}
+
+main{
+    text-align: center;
+}
+
+.continer{
+    display: inline-block;
+    width: 400px;
+    border:solid 1px #00000014;
+    padding:40px;
+    background:white;
+    box-shadow:0px 10px 10px 10px #5450500f;
+    
+    
+}
+
+.logo{
+    margin-top:20px;
+}
+.logo img{
+    width:65px;
+
+}
+
+.title{
+    font-weight:bold;
+    font-size:1.5em;
+    margin-top:20px;
+}
+
+.col{
+    margin-top:26px;
+}
+
+.col input{
+    width:100%;
+    padding:14px;
+}
+
+.coll{
+    display:flex;
+    align-items:center;
+    border:solid 1px black;
+    margin-top:20px;
+}
+
+.coll input{
+    padding:14px;
+    width:90%;
+    border:none;
+}
+
+.coll img{
+    width:10%;
+}
+
+.a{
+    text-align:left;
+    margin-top:10px;
+}
+
+.a a{
+    text-decoration:none;
+    color:#00008f;
+    font-weight:bold;
+    font-size:0.93em;
+}
+
+.but{
+    margin-top:20px;
+}
+
+.but button{
+    width:100%;
+    padding:14px;
+    background:#00008f;
+    color:white;
+    border:none;
+    font-size:1em;
+}
+
+hr {
+      margin-top:34px;
+    border: none;
+    border-top: 1px double #3333335e;
+    color: #333;
+    overflow: visible;
+   
+   
+  }
+  
+  hr::after {
+    background: #fff;
+      border-radius:10px;
+    content: 'ODER';
+    padding: 0 9px;
+    position: relative;
+    top: -12px;
+      font-size:0.8em;
+  }
+
+
+.se{
+    display:flex;
+    align-items:center;
+      border:solid 2px #00008f;
+    padding:7px;
+    margin-top:20px;
+    
+}
+
+.l {
+    width:25%;
+    text-align:right;
+}
+
+.l img{
+   width:34px; 
+}
+.r{
+    font-weight:bold;
+    color:#00008f;
+}
+
+.a1{
+    display:flex;
+    align-items:center;
+    margin-top:20px;
+}
+
+.a1 img{
+    width:24px;
+}
+
+.a1 a{
+    text-decoration:none;
+    color:#00008f;
+    font-weight:bold;
+    font-size:0.90em; 
+    margin-left:0px;
+    text-align:left;
+}
+
+
+footer{
+    background: #4976ba;
+    padding:20px 50px ;
+}
+
+.f1{
+    display: flex;
+    align-items: center;
+}
+
+.f1 span{
+    width:34%;
+    text-align: left;
+    color:white;
+}
+
+.f1 label{
+    text-align: left;
+    color:white;
+}
+
+.f2{
+    display: flex;
+    align-items: center;
+    margin-top:20px;
+}
+
+.f2 a{
+    width:34%;
+    text-align: left;
+    text-decoration:none;
+    color:#ffffff8c;
+
+}
+
+.f2 label{
+     color:#ffffff8c;  
+}
+
+.gg{
+    border:solid 1px #ffffff52;
+    margin-top:20px;
+}
+
+.fa{
+     margin-top:20px; 
+}
+
+.fa a{
+    text-decoration:none;
+    color:#ffffff8c;  
+    font-size: 0.9em;
+}
+
+.fo2{
+    display: none;
+}
+
+@media screen and (max-width: 992px){
+
+    .continer{
+    display: inline-block;
+    width: 500px;
+    border:solid 1px #00000014;
+    padding:40px;
+    background:white;
+    box-shadow:none;
+    
+    
+}
+
+    footer{
+    background: #4976ba;
+    padding:20px 50px ;
+}
+
+.f1{
+    display: flex;
+    align-items: center;
+}
+
+.f1 span{
+    width:50%;
+    text-align: left;
+    color:white;
+}
+
+.f1 label{
+    display:block;
+    text-align: left;
+    color:white;
+}
+
+.f2{
+    display: flex;
+    align-items: center;
+    margin-top:20px;
+}
+
+.f2 a{
+    width:50%;
+    text-align: left;
+    text-decoration:none;
+    color:#ffffff8c;
+
+}
+
+.f2 label{
+     color:#ffffff8c;  
+}
+
+.gg{
+    border:solid 1px #ffffff52;
+    margin-top:20px;
+}
+
+
+
+    
+    .fa{
+        text-align:center;
+     margin-top:20px; 
+}
+  
+}
+
+
+@media screen and (max-width: 500px){
+
+    
+    .continer{
+    display: inline-block;
+    width: 500px;
+    border:solid 1px #00000014;
+    padding:40px;
+    background:white;
+    box-shadow:none;
+    
+    
+}
+
+.fo1{
+    display:none;
+}
+
+    .fo2{
+        display:block;
+    }
+    
+    footer{
+    background: #4976ba;
+    padding:0 ;
+        margin-top:40px;
+}
+
+.f1{
+    display: block;
+    align-items: center;
+}
+
+.f1 span{
+    width:100%;
+    display:block;
+    text-align: left;
+    color:white;
+    padding:10px;
+    
+}
+
+.f1 label{
+    display:block;
+    text-align: left;
+    color:white;
+    padding:10px;
+    background:#3a5e95;
+}
+
+.f2{
+    display: block;
+    align-items: center;
+    margin-top:0px;
+}
+
+.f2 a{
+    width:100%;
+    text-align: left;
+    display:block;
+    text-decoration:none;
+    color:#ffffff;
+    padding:10px;
+
+}
+
+.f2 label{
+     color:#ffffff8c; 
+    display:block;
+     padding:10px;
+    background:#3a5e95;
+}
+
+.gg{
+   display:none;
+}
+
+ 
+    .fa{
+        text-align:center;
+     margin-top:20px; 
+        padding:10px;
+        
+}
+
+   
+}
